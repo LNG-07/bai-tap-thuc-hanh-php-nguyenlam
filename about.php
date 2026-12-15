@@ -8,6 +8,11 @@ $projects = [
         "tech"  => "JavaScript, Node.js, HTML",
         "link"  => "https://github.com/LNG-07/brute-force-protection",
     ],
+    [
+        "title" => "Hệ thống quản lý thư viện mini (Nhóm 6)",
+        "tech"  => "PHP 8.x, MySQL, MVC",
+        "link"  => "https://github.com/LNG-07/studenthub",
+    ],
 ];
 ?>
 <!DOCTYPE html>
@@ -17,7 +22,7 @@ $projects = [
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Giới thiệu - <?= $name ?></title>
   <style>
-    * { box-sizing: border-box; }
+    *, *::before, *::after { box-sizing: border-box; }
     body {
       margin: 0;
       font-family: "Segoe UI", Arial, sans-serif;
