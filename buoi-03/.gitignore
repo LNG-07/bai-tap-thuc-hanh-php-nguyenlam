@@ -1,0 +1,6 @@
+bai-3-8/uploads/avatars/*
+!bai-3-8/uploads/avatars/.gitkeep
+bai-3-9/uploads/covers/*
+!bai-3-9/uploads/covers/.gitkeep
+.DS_Store
+Thumbs.db

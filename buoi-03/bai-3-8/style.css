@@ -1,0 +1,153 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #222;
+    background-color: #f4f6f9;
+}
+
+.page {
+    min-height: 100vh;
+    padding: 32px 16px;
+}
+
+.card {
+    max-width: 520px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    border: 1px solid #e1e5eb;
+    border-radius: 10px;
+    padding: 28px 30px;
+}
+
+.form-title {
+    margin: 0 0 6px 0;
+    text-align: center;
+    font-size: 26px;
+    color: #16487a;
+}
+
+.form-subtitle {
+    margin: 0 0 22px 0;
+    text-align: center;
+    color: #666;
+    font-size: 13px;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+    color: #2c3e50;
+}
+
+.required {
+    color: #c9302c;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="file"],
+select,
+textarea {
+    width: 100%;
+    padding: 9px 11px;
+    border: 1px solid #cfd6de;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 14px;
+    background-color: #fff;
+    color: #222;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #1d6fc2;
+}
+
+textarea {
+    min-height: 115px;
+    resize: vertical;
+}
+
+.input-error {
+    border-color: #d9534f !important;
+    background-color: #fdf2f2 !important;
+}
+
+.error-text {
+    color: #c9302c;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+.hint-text {
+    color: #6c757d;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 11px 18px;
+    border: none;
+    border-radius: 6px;
+    background-color: #1d6fc2;
+    color: #fff;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-submit:hover {
+    background-color: #16599c;
+}
+
+.alert {
+    padding: 12px 15px;
+    border-radius: 5px;
+    margin-bottom: 18px;
+    border: 1px solid transparent;
+}
+
+.alert-success {
+    background-color: #edf7ed;
+    border-color: #b7dfb9;
+    color: #1e5631;
+}
+
+.alert-error {
+    background-color: #fdf2f2;
+    border-color: #f1c0c0;
+    color: #a92622;
+}
+
+.result-list {
+    margin: 10px 0 0 0;
+    padding-left: 18px;
+}
+
+.result-list li {
+    margin-bottom: 4px;
+}
+
+.preview-img {
+    display: block;
+    margin-top: 8px;
+    max-width: 140px;
+    max-height: 140px;
+    border: 1px solid #d0d7de;
+    border-radius: 5px;
+    object-fit: cover;
+}
